@@ -9,9 +9,11 @@ The main usage of this project is through the GET request
 With this request we get a JSON file with the calculated average tempereature at a certain place or PLZ in Switzerland
 
 For example the Request:
+
 `/weather?plz=4500`
 
 Gives us the following result:
+
 ![JSON File](https://user-images.githubusercontent.com/48989154/145121557-ae823f23-f50b-437a-8153-7c6e9bc96144.PNG)
 
 ## Testing the Sources
